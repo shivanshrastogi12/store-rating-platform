@@ -1,0 +1,1 @@
+const { query } = require('./src/config/database'); async function test() { try { const result = await query('SELECT NOW()'); console.log('Database connected!', result.rows[0]); process.exit(0); } catch(e) { console.error('Error:', e.message); process.exit(1); } } test();
